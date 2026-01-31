@@ -1,0 +1,75 @@
+## Ignore Visual Studio files
+.vs/
+*.suo
+*.user
+*.userprefs
+*.pdb
+*.ilk
+*.aps
+*.bsc
+*.sbr
+*.obj
+*.o
+*.lo
+*.lib
+*.ncb
+*.dep
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.com
+*.dll
+*.exe
+*.ocx
+*.pch
+*.ipch
+*.resharper
+*.vshost
+*.opensdf
+*.sdf
+*.sync
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+.buildlog
+*.pidb
+*.booproj
+*.nitf
+*.linter
+obj/
+bin/
+Generated_Code/
+
+## Ignore NuGet packages
+*.nupkg
+.nuget/packages/
+
+## Ignore dotnet tool files
+.config/dotnet-tools.json
+
+## Ignore deployment files
+*.pubxml
+*.pfx
+*.runtimeconfig.dev.json
+
+## Ignore content files
+wwwroot/
+wwwroot/dist/
+wwwroot/lib/
+
+## Ignore sensitive files
+appsettings.Development.json
+appsettings.json
+
+## Ignore temporary files
+temp/
+tmp/
+
+## Ignore log files
+logs/
+*.log
+
+## Other
+.DS_Store

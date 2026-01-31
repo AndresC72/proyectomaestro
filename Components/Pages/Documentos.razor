@@ -1,0 +1,29 @@
+@page "/documentos"
+@using ZiurDocumentsApp.Models
+@using ZiurDocumentsApp.Services
+@using Microsoft.AspNetCore.Components.QuickGrid
+@inject ZiurApiService ZiurApiService
+
+<h3>Listado de Documentos</h3>
+
+@if (documentos == null)
+{
+    <p><em>Cargando documentos...</em></p>
+}
+else
+{
+    <QuickGrid Items="@documentos.AsQueryable()">
+        <PropertyColumn Property="@(p => p.Codigo)" Title="Código" />
+        <PropertyColumn Property="@(p => p.Descripcion)" Title="Descripción" />
+        <PropertyColumn Property="@(p => p.VActiva)" Title="Activo" />
+    </QuickGrid>
+}
+
+@code {
+    private List<Documento>? documentos;
+
+    protected override async Task OnInitializedAsync()
+    {
+        documentos = await ZiurApiService.GetDocumentosFillsCombos();
+    }
+}
